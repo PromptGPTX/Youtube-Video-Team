@@ -1,0 +1,58 @@
+{
+  "id": "pointer-overlay",
+  "name": "Pointer Overlay",
+  "format": "short",
+  "version": 1,
+  "description": "Mouse/cursor tracking overlay for UI walkthroughs — shows clicks, drags, hovers",
+  "best_for": ["ui-walkthrough", "app-demo", "software-tutorial", "saas"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 12,
+    "model": "waveform",
+    "avg_shot_seconds": 5.0,
+    "first_cut_at": 2.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "smooth-pan", "zoom-to-click"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.10,
+    "screen_ui": 0.80,
+    "graphics": 0.10
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 42,
+    "max_words_on_screen": 12,
+    "uppercase": false,
+    "base_color": "#E0E0E0",
+    "highlight_color": "#FFD400",
+    "position": "center-75"
+  },
+  "overlays": [
+    { "slot": "cursor-ring", "time": "0-end", "style": "follow-mouse" },
+    { "slot": "click-ripple", "time": "each-click", "style": "expand-fade" },
+    { "slot": "key-hint", "time": "shortcuts", "style": "tooltip-bottom" }
+  ],
+  "palette": {
+    "background": "#0D1117",
+    "surface": "#161B22",
+    "text": "#E6EDF3",
+    "accent": "#58A6FF",
+    "accent2": "#A371F7",
+    "muted": "#8B949E"
+  },
+  "music": { "bpm": 95, "energy": "low", "duck_db": -6 },
+  "targets": {
+    "cuts_per_minute": 12,
+    "mean_brightness": 40,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.10, "screen_ui": 0.80, "graphics": 0.10 }
+  },
+  "source": "designed"
+}

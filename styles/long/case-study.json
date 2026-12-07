@@ -1,0 +1,59 @@
+{
+  "id": "case-study",
+  "name": "Case Study",
+  "format": "long",
+  "version": 1,
+  "description": "Business/creator breakdown with data overlays, timeline, and key takeaway cards",
+  "best_for": ["business", "creator-economy", "startup", "growth-analysis"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 7,
+    "model": "even",
+    "avg_shot_seconds": 8.5,
+    "first_cut_at": 10.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "slide-in", "data-reveal", "fade"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.30,
+    "screen_ui": 0.30,
+    "graphics": 0.30,
+    "broll": 0.10
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 36,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "timeline", "time": "chronology", "style": "bottom-bar" },
+    { "slot": "metric-card", "time": "each-metric", "style": "pop-scale" },
+    { "slot": "takeaway", "time": "conclusions", "style": "card-stack" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#00D4AA",
+    "accent2": "#FFD400",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 85, "energy": "medium", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 7,
+    "mean_brightness": 38,
+    "duration_seconds": 1500,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.30, "screen_ui": 0.30, "graphics": 0.30, "broll": 0.10 }
+  },
+  "source": "designed"
+}

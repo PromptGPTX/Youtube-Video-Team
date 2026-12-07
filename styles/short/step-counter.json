@@ -1,0 +1,58 @@
+{
+  "id": "step-counter",
+  "name": "Step Counter",
+  "format": "short",
+  "version": 1,
+  "description": "Process tutorials with numbered steps — each step builds toward complete result",
+  "best_for": ["tutorials", "recipes", "assembly", "how-to", "workflows"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 16,
+    "model": "even",
+    "avg_shot_seconds": 3.75,
+    "first_cut_at": 1.5
+  },
+  "transitions": {
+    "list": ["hard-cut", "step-slide", "checkmark-pop"],
+    "cut_probability": 0.8
+  },
+  "scene_mix": {
+    "talking_head": 0.10,
+    "screen_ui": 0.20,
+    "graphics": 0.70
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Bebas Neue",
+    "size": 56,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FFD400",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "step-number", "time": "each-step", "style": "large-circle-fill" },
+    { "slot": "progress-bar", "time": "0-end", "style": "bottom-segmented" },
+    { "slot": "checkmark", "time": "step-done", "style": "draw-check" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#FFFFFF",
+    "accent": "#FFD400",
+    "accent2": "#00D4AA",
+    "muted": "#555555"
+  },
+  "music": { "bpm": 100, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 16,
+    "mean_brightness": 35,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.10, "screen_ui": 0.20, "graphics": 0.70 }
+  },
+  "source": "designed"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "zoom-punch",
+  "name": "Zoom Punch",
+  "format": "short",
+  "version": 1,
+  "description": "Dynamic focal scaling on keyword hits — camera punches in/out for emphasis",
+  "best_for": ["tutorials", "tips", "key-points", "demos"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 20,
+    "model": "waveform",
+    "avg_shot_seconds": 3.0,
+    "first_cut_at": 1.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "zoom-punch", "snap-zoom"],
+    "cut_probability": 0.9,
+    "punch_scale": 1.35
+  },
+  "scene_mix": {
+    "talking_head": 0.40,
+    "screen_ui": 0.30,
+    "graphics": 0.30
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Bebas Neue",
+    "size": 60,
+    "max_words_on_screen": 3,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FF6B00",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "focus-ring", "time": "each-punch", "style": "expand-fade" },
+    { "slot": "key-label", "time": "keywords", "style": "pop-in-bottom" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#FFFFFF",
+    "accent": "#FF6B00",
+    "accent2": "#00D4FF",
+    "muted": "#666666"
+  },
+  "music": { "bpm": 115, "energy": "high", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 20,
+    "mean_brightness": 35,
+    "duration_seconds": 50,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.40, "screen_ui": 0.30, "graphics": 0.30 }
+  },
+  "source": "designed"
+}

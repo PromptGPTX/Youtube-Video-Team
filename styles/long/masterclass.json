@@ -1,0 +1,60 @@
+{
+  "id": "masterclass",
+  "name": "Masterclass",
+  "format": "long",
+  "version": 1,
+  "description": "Educational skill teaching — structured modules, exercises, and summary cards",
+  "best_for": ["education", "skill-teaching", "courses", "workshops"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 5,
+    "model": "even",
+    "avg_shot_seconds": 12.0,
+    "first_cut_at": 15.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "fade", "module-transition", "slide"],
+    "cut_probability": 0.6
+  },
+  "scene_mix": {
+    "talking_head": 0.40,
+    "screen_ui": 0.30,
+    "graphics": 0.20,
+    "broll": 0.10
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 36,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "module-title", "time": "each-module", "style": "full-title-card" },
+    { "slot": "exercise-card", "time": "exercises", "style": "side-panel" },
+    { "slot": "key-point", "time": "takeaways", "style": "bullet-reveal" },
+    { "slot": "progress", "time": "0-end", "style": "top-bar-segmented" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#4ECDC4",
+    "accent2": "#FFD400",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 75, "energy": "low", "duck_db": -12 },
+  "targets": {
+    "cuts_per_minute": 5,
+    "mean_brightness": 40,
+    "duration_seconds": 2400,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.40, "screen_ui": 0.30, "graphics": 0.20, "broll": 0.10 }
+  },
+  "source": "designed"
+}

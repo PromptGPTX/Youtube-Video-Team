@@ -1,0 +1,9 @@
+# Examples Directory
+
+Place example outputs here:
+- `short-behind-the-person.mp4` — Behind The Person style demo
+- `short-ranking-list.mp4` — Ranking List style demo
+- `long-build-in-public.mp4` — Build In Public style demo
+- `long-documentary-short.mp4` — Documentary Short style demo
+
+Generated videos go to `output/<job_id>/final/video.mp4` during runs.

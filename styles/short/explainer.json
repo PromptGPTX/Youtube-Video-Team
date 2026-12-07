@@ -1,0 +1,59 @@
+{
+  "id": "explainer",
+  "name": "Explainer",
+  "format": "short",
+  "version": 1,
+  "description": "Steal what works framework comparing niches with animated arrows and callout boxes",
+  "best_for": ["education", "frameworks", "concepts", "how-it-works"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 18,
+    "model": "waveform",
+    "avg_shot_seconds": 3.3,
+    "first_cut_at": 1.5
+  },
+  "transitions": {
+    "list": ["hard-cut", "arrow-sweep", "box-expand"],
+    "cut_probability": 0.8,
+    "arrow_color": "#FFD400"
+  },
+  "scene_mix": {
+    "talking_head": 0.30,
+    "screen_ui": 0.30,
+    "graphics": 0.40
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Montserrat ExtraBold",
+    "size": 58,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FFD400",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "arrow-callout", "time": "each-concept", "style": "draw-then-hold" },
+    { "slot": "step-counter", "time": "0-end", "style": "top-right" },
+    { "slot": "framework-box", "time": "each-framework", "style": "scale-in" }
+  ],
+  "palette": {
+    "background": "#0B0B09",
+    "surface": "#171613",
+    "text": "#F6F7F7",
+    "accent": "#FFD400",
+    "accent2": "#4ECDC4",
+    "muted": "#676674"
+  },
+  "music": { "bpm": 108, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 18,
+    "mean_brightness": 38,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.30, "screen_ui": 0.30, "graphics": 0.40 }
+  },
+  "source": "designed"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "deep-dive-essay",
+  "name": "Deep Dive Essay",
+  "format": "long",
+  "version": 1,
+  "description": "Documentary style with chapter markers, b-roll inserts, and narrative pacing",
+  "best_for": ["investigations", "documentary", "analysis", "long-form-education"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 6,
+    "model": "even",
+    "avg_shot_seconds": 10.0,
+    "first_cut_at": 15.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "l-cut", "j-cut"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.40,
+    "screen_ui": 0.15,
+    "graphics": 0.25,
+    "broll": 0.20
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 36,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "chapter-marker", "time": "each-chapter", "style": "title-card" },
+    { "slot": "source-citation", "time": "claims", "style": "bottom-fade" },
+    { "slot": "pull-quote", "time": "key-moments", "style": "center-scale" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#FFD400",
+    "accent2": "#4ECDC4",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 75, "energy": "low", "duck_db": -12 },
+  "targets": {
+    "cuts_per_minute": 6,
+    "mean_brightness": 40,
+    "duration_seconds": 1200,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.40, "screen_ui": 0.15, "graphics": 0.25, "broll": 0.20 }
+  },
+  "source": "designed"
+}

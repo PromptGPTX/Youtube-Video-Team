@@ -1,0 +1,57 @@
+{
+  "id": "minimal-dark",
+  "name": "Minimal Dark",
+  "format": "short",
+  "version": 1,
+  "description": "Clean dark-mode UI presentation with low cognitive load — focused, calm, premium",
+  "best_for": ["ui-demos", "app-walkthroughs", "calm-education", "premium-brand"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 10,
+    "model": "even",
+    "avg_shot_seconds": 6.0,
+    "first_cut_at": 3.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "fade", "slide"],
+    "cut_probability": 0.6
+  },
+  "scene_mix": {
+    "talking_head": 0.10,
+    "screen_ui": 0.70,
+    "graphics": 0.20
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 44,
+    "max_words_on_screen": 10,
+    "uppercase": false,
+    "base_color": "#E0E0E0",
+    "highlight_color": "#64B5F6",
+    "position": "center-70"
+  },
+  "overlays": [
+    { "slot": "corner-badge", "time": "each-screen", "style": "subtle-fade" },
+    { "slot": "focus-highlight", "time": "interactions", "style": "ring-expand" }
+  ],
+  "palette": {
+    "background": "#0F0F0F",
+    "surface": "#1A1A1A",
+    "text": "#E0E0E0",
+    "accent": "#64B5F6",
+    "accent2": "#A5D6A7",
+    "muted": "#757575"
+  },
+  "music": { "bpm": 85, "energy": "low", "duck_db": -6 },
+  "targets": {
+    "cuts_per_minute": 10,
+    "mean_brightness": 30,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.10, "screen_ui": 0.70, "graphics": 0.20 }
+  },
+  "source": "designed"
+}

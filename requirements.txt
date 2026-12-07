@@ -1,0 +1,36 @@
+# Content Production Engine — Requirements
+
+# Core video/image processing
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+Pillow>=10.0.0
+
+# Video editing & FFmpeg
+ffmpeg-python>=0.2.8
+moviepy>=1.0.3
+pydub>=0.25.1
+proglog>=0.1.10
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# XTTS v2 (Coqui TTS) - downloads ~1.8GB model on first run
+TTS>=0.22.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Optional: faster caption alignment
+# faster-whisper>=1.0.0
+
+# Utilities
+tqdm>=4.66.0
+pyyaml>=6.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+ruff>=0.1.0

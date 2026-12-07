@@ -1,0 +1,59 @@
+{
+  "id": "podcast-multicam",
+  "name": "Podcast Multicam",
+  "format": "long",
+  "version": 1,
+  "description": "Speaker switching with active-speaker framing, wide/tight/over-shoulder angles",
+  "best_for": ["conversations", "interviews", "panels", "debates"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 4,
+    "model": "waveform",
+    "avg_shot_seconds": 15.0,
+    "first_cut_at": 5.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "speaker-swap"],
+    "cut_probability": 0.8
+  },
+  "scene_mix": {
+    "talking_head": 0.85,
+    "screen_ui": 0.05,
+    "graphics": 0.10,
+    "broll": 0.0
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 34,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "speaker-name", "time": "speaker-change", "style": "bottom-third" },
+    { "slot": "topic-tag", "time": "topic-shift", "style": "top-right" },
+    { "slot": "timestamp", "time": "0-end", "style": "corner-clock" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#FFD400",
+    "accent2": "#4ECDC4",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 70, "energy": "low", "duck_db": -15 },
+  "targets": {
+    "cuts_per_minute": 4,
+    "mean_brightness": 35,
+    "duration_seconds": 3600,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.85, "screen_ui": 0.05, "graphics": 0.10, "broll": 0.0 }
+  },
+  "source": "designed"
+}

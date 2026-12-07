@@ -1,0 +1,57 @@
+{
+  "id": "pov-walkthrough",
+  "name": "POV Walkthrough",
+  "format": "short",
+  "version": 1,
+  "description": "Immersive first-person perspective — viewer sees through creator's eyes",
+  "best_for": ["tutorials", "cooking", "crafting", "gaming", "assembly"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 10,
+    "model": "waveform",
+    "avg_shot_seconds": 6.0,
+    "first_cut_at": 2.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "smooth-pan", "hand-transition"],
+    "cut_probability": 0.6
+  },
+  "scene_mix": {
+    "talking_head": 0.0,
+    "screen_ui": 0.0,
+    "graphics": 1.0
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 44,
+    "max_words_on_screen": 10,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "center-75"
+  },
+  "overlays": [
+    { "slot": "hand-guide", "time": "interactions", "style": "arrow-point" },
+    { "slot": "step-counter", "time": "0-end", "style": "top-left" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#FFFFFF",
+    "accent": "#FF6B00",
+    "accent2": "#00D4AA",
+    "muted": "#555555"
+  },
+  "music": { "bpm": 90, "energy": "low", "duck_db": -6 },
+  "targets": {
+    "cuts_per_minute": 10,
+    "mean_brightness": 45,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.0, "screen_ui": 0.0, "graphics": 1.0 }
+  },
+  "source": "designed"
+}

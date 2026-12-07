@@ -1,0 +1,59 @@
+{
+  "id": "video-essay",
+  "name": "Video Essay",
+  "format": "long",
+  "version": 1,
+  "description": "Cultural analysis with visual references, clip commentary, and thesis structure",
+  "best_for": ["cultural-analysis", "critique", "media-analysis", "video-essays"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 8,
+    "model": "waveform",
+    "avg_shot_seconds": 7.5,
+    "first_cut_at": 8.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "l-cut", "j-cut", "match-cut"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.35,
+    "screen_ui": 0.10,
+    "graphics": 0.25,
+    "broll": 0.30
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 34,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "thesis-card", "time": "opening", "style": "center-title" },
+    { "slot": "reference-badge", "time": "clips", "style": "corner-citation" },
+    { "slot": "section-title", "time": "each-section", "style": "slide-in" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#E94560",
+    "accent2": "#00D4AA",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 80, "energy": "low", "duck_db": -12 },
+  "targets": {
+    "cuts_per_minute": 8,
+    "mean_brightness": 38,
+    "duration_seconds": 1800,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.35, "screen_ui": 0.10, "graphics": 0.25, "broll": 0.30 }
+  },
+  "source": "designed"
+}

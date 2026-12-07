@@ -1,0 +1,123 @@
+{
+  "name": "content-engine",
+  "version": "1.0.0",
+  "description": "AI-powered video production pipeline with 16 agents, XTTS v2 voice cloning, and 30+ editing styles",
+  "author": "Content Engine Team",
+  "license": "MIT",
+  "repository": "https://github.com/yourusername/content-engine",
+  "keywords": ["video", "ai", "content-creation", "voice-cloning", "editing", "pipeline"],
+  "claude_code_version": ">=1.0.0",
+  "commands": [
+    {
+      "name": "create",
+      "description": "Create a new video from topic to publish — interactive onboarding",
+      "entry_point": "engine/run.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "topic": { "type": "string", "description": "Video topic or prompt" },
+          "format": { "type": "string", "enum": ["short", "video"], "description": "Short-form (9:16) or long-form (16:9)" },
+          "style": { "type": "string", "description": "Style ID (e.g., behind-the-person)" },
+          "voice_mode": { "type": "string", "enum": ["ai", "clone"], "description": "AI voice or clone your voice" },
+          "voice": { "type": "string", "description": "Path to 1-min voice sample for cloning" },
+          "platform": { "type": "string", "enum": ["youtube", "tiktok", "reels"], "default": "youtube" },
+          "duration": { "type": "integer", "description": "Target duration in seconds" },
+          "interactive": { "type": "boolean", "description": "Force interactive onboarding" },
+          "dry_run": { "type": "boolean", "description": "Validate config only" }
+        }
+      }
+    },
+    {
+      "name": "analyze-style",
+      "description": "Analyze a reference video to extract its editing style as a JSON recipe",
+      "entry_point": "engine/analyze.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "video": { "type": "string", "description": "Path to reference video" },
+          "output": { "type": "string", "description": "Output JSON path" },
+          "fps": { "type": "number", "default": 1.0, "description": "Sampling FPS" },
+          "max_frames": { "type": "integer", "default": 300, "description": "Max frames to extract" }
+        },
+        "required": ["video"]
+      }
+    },
+    {
+      "name": "clone-voice",
+      "description": "Clone a voice from 1-minute sample using XTTS v2 (local, 90-99% similarity)",
+      "entry_point": "voice/clone.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "sample": { "type": "string", "description": "Path to reference audio (30-120s)" },
+          "name": { "type": "string", "description": "Profile name" },
+          "language": { "type": "string", "default": "en", "description": "Language code" },
+          "list": { "type": "boolean", "description": "List existing profiles" }
+        },
+        "required": ["sample"]
+      }
+    },
+    {
+      "name": "validate-voice",
+      "description": "Validate a voice sample for XTTS v2 cloning quality",
+      "entry_point": "voice/validate_sample.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "audio": { "type": "string", "description": "Path to audio file" }
+        },
+        "required": ["audio"]
+      }
+    },
+    {
+      "name": "render-voice",
+      "description": "Generate speech from text using a cloned voice profile",
+      "entry_point": "voice/render.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "Text to synthesize" },
+          "profile": { "type": "string", "description": "Path to voice profile JSON" },
+          "output": { "type": "string", "description": "Output WAV path" },
+          "script": { "type": "string", "description": "Path to script JSON file" },
+          "language": { "type": "string", "default": "en" },
+          "speed": { "type": "number", "default": 1.0 },
+          "list_profiles": { "type": "boolean", "description": "List available profiles" }
+        }
+      }
+    },
+    {
+      "name": "check-similarity",
+      "description": "Measure voice cloning similarity (target 90-99%)",
+      "entry_point": "voice/similarity.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "reference": { "type": "string", "description": "Reference audio file" },
+          "synthesized": { "type": "string", "description": "Synthesized audio file or directory" },
+          "profile": { "type": "string", "description": "Voice profile JSON (alternative to reference)" },
+          "batch": { "type": "boolean", "description": "Treat synthesized as directory" }
+        },
+        "required": ["reference", "synthesized"]
+      }
+    },
+    {
+      "name": "resume",
+      "description": "Resume a pipeline job from saved state",
+      "entry_point": "engine/pipeline.py",
+      "args_schema": {
+        "type": "object",
+        "properties": {
+          "job_dir": { "type": "string", "description": "Job directory to resume" }
+        },
+        "required": ["job_dir"]
+      }
+    }
+  ],
+  "agents_path": "agents",
+  "skills_path": "skills",
+  "styles_path": "styles",
+  "assets_path": "assets",
+  "engine_path": "engine",
+  "voice_path": "voice"
+}

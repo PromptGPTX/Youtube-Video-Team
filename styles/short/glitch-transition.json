@@ -1,0 +1,59 @@
+{
+  "id": "glitch-transition",
+  "name": "Glitch Transition",
+  "format": "short",
+  "version": 1,
+  "description": "Cyberpunk glitch cuts between rapid scene changes — RGB shift, scanlines, digital noise",
+  "best_for": ["tech", "gaming", "cyberpunk", "ai", "futuristic"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 60,
+  "pacing": {
+    "cuts_per_minute": 28,
+    "model": "accelerating",
+    "avg_shot_seconds": 2.1,
+    "first_cut_at": 0.8
+  },
+  "transitions": {
+    "list": ["hard-cut", "glitch-rgb", "glitch-scanline", "static-burst", "datamosh"],
+    "cut_probability": 0.95,
+    "glitch_intensity": "high"
+  },
+  "scene_mix": {
+    "talking_head": 0.10,
+    "screen_ui": 0.30,
+    "graphics": 0.60
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "JetBrains Mono",
+    "size": 52,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#00FF00",
+    "highlight_color": "#FF00FF",
+    "position": "center-60"
+  },
+  "overlays": [
+    { "slot": "glitch-overlay", "time": "each-cut", "style": "random-shift" },
+    { "slot": "terminal-text", "time": "beats", "style": "typewriter" },
+    { "slot": "scanlines", "time": "0-end", "style": "subtle-animated" }
+  ],
+  "palette": {
+    "background": "#000000",
+    "surface": "#0A0A0A",
+    "text": "#00FF00",
+    "accent": "#FF00FF",
+    "accent2": "#00FFFF",
+    "muted": "#333333"
+  },
+  "music": { "bpm": 135, "energy": "max", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 28,
+    "mean_brightness": 20,
+    "duration_seconds": 40,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.10, "screen_ui": 0.30, "graphics": 0.60 }
+  },
+  "source": "designed"
+}

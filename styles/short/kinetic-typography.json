@@ -1,0 +1,58 @@
+{
+  "id": "kinetic-typography",
+  "name": "Kinetic Typography",
+  "format": "short",
+  "version": 1,
+  "description": "Word-by-word highlighted pop-up captions synced to voice — text IS the visual",
+  "best_for": ["quotes", "poetry", "educational", "motivation", "lyrics"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 8,
+    "model": "waveform",
+    "avg_shot_seconds": 7.5,
+    "first_cut_at": 0.0
+  },
+  "transitions": {
+    "list": ["crossfade", "text-morph", "letter-by-letter"],
+    "cut_probability": 0.3
+  },
+  "scene_mix": {
+    "talking_head": 0.05,
+    "screen_ui": 0.05,
+    "graphics": 0.90
+  },
+  "captions": {
+    "mode": "karaoke_1",
+    "font": "Montserrat ExtraBold",
+    "size": 84,
+    "max_words_on_screen": 1,
+    "uppercase": true,
+    "base_color": "#CCCCCC",
+    "highlight_color": "#FFD400",
+    "position": "center-50",
+    "letter_spacing": 2,
+    "line_height": 1.4
+  },
+  "overlays": [
+    { "slot": "text-glow", "time": "each-word", "style": "pulse-fade" }
+  ],
+  "palette": {
+    "background": "#050505",
+    "surface": "#0D0D0D",
+    "text": "#FFFFFF",
+    "accent": "#FFD400",
+    "accent2": "#FFFFFF",
+    "muted": "#555555"
+  },
+  "music": { "bpm": 80, "energy": "low", "duck_db": -6 },
+  "targets": {
+    "cuts_per_minute": 8,
+    "mean_brightness": 15,
+    "duration_seconds": 50,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.05, "screen_ui": 0.05, "graphics": 0.90 }
+  },
+  "source": "designed"
+}

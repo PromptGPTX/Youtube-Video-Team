@@ -1,0 +1,5 @@
+{
+  "name": "clone-voice",
+  "description": "Clone a voice from a 1-minute sample using local XTTS v2 and save a reusable voice profile.",
+  "runs": "python voice/clone.py"
+}

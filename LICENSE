@@ -1,0 +1,52 @@
+MIT License
+
+Copyright (c) 2024 Content Production Engine Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+### XTTS v2 Model (Coqui TTS)
+**License:** Coqui Public Model License (CPML)
+**Source:** https://github.com/coqui-ai/TTS
+**Note:** Model weights downloaded separately (~1.8GB). Commercial use permitted per CPML.
+
+### Fonts (bundled via reference, not included in repo)
+- **Inter:** SIL Open Font License 1.1 — https://fonts.google.com/specimen/Inter
+- **Montserrat:** SIL Open Font License 1.1 — https://fonts.google.com/specimen/Montserrat
+- **Bebas Neue:** SIL Open Font License 1.1 — https://fonts.google.com/specimen/Bebas+Neue
+- **JetBrains Mono:** SIL Open Font License 1.1 — https://fonts.google.com/specimen/JetBrains+Mono
+
+### Style Recipes (styles/*.json)
+**License:** CC0 1.0 Universal (Public Domain Dedication)
+**Note:** Style JSON files are creative works released to public domain.
+
+### Dependencies (Python packages)
+Each dependency retains its own license. Major dependencies:
+- OpenCV: Apache 2.0
+- NumPy: BSD-3-Clause
+- scikit-learn: BSD-3-Clause
+- FFmpeg: LGPL 2.1 / GPL 2.0 (depending on build)
+- MoviePy: MIT
+- PyTorch: BSD-3-Clause
+- TTS (Coqui): Mozilla Public License 2.0
+
+See individual package licenses in site-packages after installation.

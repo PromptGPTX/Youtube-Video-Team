@@ -1,0 +1,58 @@
+{
+  "id": "comment-reader",
+  "name": "Comment Reader",
+  "format": "short",
+  "version": 1,
+  "description": "Community engagement style — reading and reacting to comments with on-screen bubbles",
+  "best_for": ["community", "qa", "reactions", "engagement"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 14,
+    "model": "waveform",
+    "avg_shot_seconds": 4.3,
+    "first_cut_at": 1.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "bubble-pop", "slide-up"],
+    "cut_probability": 0.8
+  },
+  "scene_mix": {
+    "talking_head": 0.50,
+    "screen_ui": 0.0,
+    "graphics": 0.50
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 48,
+    "max_words_on_screen": 12,
+    "uppercase": false,
+    "base_color": "#F6F7F7",
+    "highlight_color": "#FFD400",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "comment-bubble", "time": "each-comment", "style": "float-in-left" },
+    { "slot": "username-badge", "time": "each-comment", "style": "top-left" },
+    { "slot": "reaction-cam", "time": "reactions", "style": "pip-corner" }
+  ],
+  "palette": {
+    "background": "#0B0B09",
+    "surface": "#171613",
+    "text": "#F6F7F7",
+    "accent": "#FFD400",
+    "accent2": "#00D4AA",
+    "muted": "#676674"
+  },
+  "music": { "bpm": 100, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 14,
+    "mean_brightness": 35,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.50, "screen_ui": 0.0, "graphics": 0.50 }
+  },
+  "source": "designed"
+}

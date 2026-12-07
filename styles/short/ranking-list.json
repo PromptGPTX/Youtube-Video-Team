@@ -1,0 +1,59 @@
+{
+  "id": "ranking-list",
+  "name": "Ranking List",
+  "format": "short",
+  "version": 1,
+  "description": "Dynamic tier-list / top-list ranking overlays with progress indicators and reveal animations",
+  "best_for": ["tier-lists", "top-n", "comparisons", "best-of"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 22,
+    "model": "accelerating",
+    "avg_shot_seconds": 2.7,
+    "first_cut_at": 1.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "slide-up", "pop-in"],
+    "cut_probability": 0.9,
+    "slide_direction": "bottom"
+  },
+  "scene_mix": {
+    "talking_head": 0.15,
+    "screen_ui": 0.25,
+    "graphics": 0.60
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Bebas Neue",
+    "size": 56,
+    "max_words_on_screen": 3,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#00FF88",
+    "position": "center-70"
+  },
+  "overlays": [
+    { "slot": "tier-card", "time": "each-item", "style": "flip-reveal" },
+    { "slot": "progress-counter", "time": "0-end", "style": "circle-fill" },
+    { "slot": "rank-badge", "time": "each-item", "style": "pop-scale" }
+  ],
+  "palette": {
+    "background": "#0A0A0F",
+    "surface": "#141420",
+    "text": "#FFFFFF",
+    "accent": "#00FF88",
+    "accent2": "#FFD400",
+    "muted": "#6E6E8A"
+  },
+  "music": { "bpm": 128, "energy": "high", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 22,
+    "mean_brightness": 28,
+    "duration_seconds": 50,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.15, "screen_ui": 0.25, "graphics": 0.60 }
+  },
+  "source": "designed"
+}

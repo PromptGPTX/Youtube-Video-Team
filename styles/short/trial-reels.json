@@ -1,0 +1,58 @@
+{
+  "id": "trial-reels",
+  "name": "Trial Reels",
+  "format": "short",
+  "version": 1,
+  "description": "High-impact hook cards with instant keyword highlighting and rapid visual shifts",
+  "best_for": ["hooks", "viral-clips", "attention-grabbers", "cta-heavy"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 60,
+  "pacing": {
+    "cuts_per_minute": 30,
+    "model": "accelerating",
+    "avg_shot_seconds": 2.0,
+    "first_cut_at": 0.5
+  },
+  "transitions": {
+    "list": ["hard-cut", "flash-white", "glitch", "zoom-punch"],
+    "cut_probability": 0.95
+  },
+  "scene_mix": {
+    "talking_head": 0.25,
+    "screen_ui": 0.15,
+    "graphics": 0.60
+  },
+  "captions": {
+    "mode": "karaoke_1",
+    "font": "Bebas Neue",
+    "size": 72,
+    "max_words_on_screen": 2,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FF006E",
+    "position": "center-55"
+  },
+  "overlays": [
+    { "slot": "hook-card", "time": "0-2s", "style": "full-screen-punch" },
+    { "slot": "keyword-flash", "time": "each-keyword", "style": "scale-rotate" },
+    { "slot": "cta-bar", "time": "last-3s", "style": "slide-up-pulse" }
+  ],
+  "palette": {
+    "background": "#000000",
+    "surface": "#0D0D0D",
+    "text": "#FFFFFF",
+    "accent": "#FF006E",
+    "accent2": "#3A86FF",
+    "muted": "#888888"
+  },
+  "music": { "bpm": 140, "energy": "max", "duck_db": -12 },
+  "targets": {
+    "cuts_per_minute": 30,
+    "mean_brightness": 25,
+    "duration_seconds": 35,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.25, "screen_ui": 0.15, "graphics": 0.60 }
+  },
+  "source": "designed"
+}

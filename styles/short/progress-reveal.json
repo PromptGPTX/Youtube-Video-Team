@@ -1,0 +1,58 @@
+{
+  "id": "progress-reveal",
+  "name": "Progress Reveal",
+  "format": "short",
+  "version": 1,
+  "description": "Build process with progressive reveal — each step unveils more of the final result",
+  "best_for": ["transformations", "build-process", "before-after", "crafting"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 14,
+    "model": "accelerating",
+    "avg_shot_seconds": 4.3,
+    "first_cut_at": 2.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "wipe-reveal", "morph"],
+    "cut_probability": 0.8
+  },
+  "scene_mix": {
+    "talking_head": 0.10,
+    "screen_ui": 0.20,
+    "graphics": 0.70
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Bebas Neue",
+    "size": 52,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#00FF88",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "progress-ring", "time": "0-end", "style": "segmented-fill" },
+    { "slot": "step-label", "time": "each-step", "style": "slide-up" },
+    { "slot": "final-reveal", "time": "last-3s", "style": "scale-glow" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#FFFFFF",
+    "accent": "#00FF88",
+    "accent2": "#FFD400",
+    "muted": "#555555"
+  },
+  "music": { "bpm": 100, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 14,
+    "mean_brightness": 35,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.10, "screen_ui": 0.20, "graphics": 0.70 }
+  },
+  "source": "designed"
+}

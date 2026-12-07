@@ -1,0 +1,58 @@
+{
+  "id": "behind-the-person",
+  "name": "Behind The Person",
+  "format": "short",
+  "version": 1,
+  "description": "Floating behind a live speaker with layered background elements and dynamic depth",
+  "best_for": ["commentary", "reaction", "analysis", "opinion"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 16,
+    "model": "waveform",
+    "avg_shot_seconds": 3.75,
+    "first_cut_at": 1.5
+  },
+  "transitions": {
+    "list": ["hard-cut", "zoom-punch", "slide-in"],
+    "cut_probability": 0.8,
+    "zoom_direction": "alternating"
+  },
+  "scene_mix": {
+    "talking_head": 0.45,
+    "screen_ui": 0.20,
+    "graphics": 0.35
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Montserrat ExtraBold",
+    "size": 64,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#F6F7F7",
+    "highlight_color": "#FFD400",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "progress-bar", "time": "0-end", "style": "top-gradient" },
+    { "slot": "keyword-badge", "time": "beats", "style": "pop-scale" }
+  ],
+  "palette": {
+    "background": "#0B0B09",
+    "surface": "#171613",
+    "text": "#F6F7F7",
+    "accent": "#FFD400",
+    "accent2": "#83452A",
+    "muted": "#676674"
+  },
+  "music": { "bpm": 110, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 16,
+    "mean_brightness": 32,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.45, "screen_ui": 0.20, "graphics": 0.35 }
+  },
+  "source": "analyzed:reference-video"
+}

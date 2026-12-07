@@ -1,0 +1,58 @@
+{
+  "id": "storytelling",
+  "name": "Storytelling",
+  "format": "short",
+  "version": 1,
+  "description": "Chapterized timer elements with comment/stat bubble overlays for narrative hooks",
+  "best_for": ["narrative", "mini-doc", "personal-story", "case-study"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 12,
+    "model": "even",
+    "avg_shot_seconds": 5.0,
+    "first_cut_at": 3.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "ink-wipe"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.50,
+    "screen_ui": 0.10,
+    "graphics": 0.40
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 48,
+    "max_words_on_screen": 12,
+    "uppercase": false,
+    "base_color": "#F6F7F7",
+    "highlight_color": "#FFD400",
+    "position": "center-75"
+  },
+  "overlays": [
+    { "slot": "chapter-timer", "time": "each-chapter", "style": "count-up" },
+    { "slot": "comment-bubble", "time": "reactions", "style": "float-in" },
+    { "slot": "stat-popup", "time": "key-facts", "style": "scale-glow" }
+  ],
+  "palette": {
+    "background": "#0C0C0C",
+    "surface": "#161616",
+    "text": "#F0F0F0",
+    "accent": "#FFD400",
+    "accent2": "#E85D04",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 90, "energy": "low", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 12,
+    "mean_brightness": 40,
+    "duration_seconds": 58,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.50, "screen_ui": 0.10, "graphics": 0.40 }
+  },
+  "source": "designed"
+}

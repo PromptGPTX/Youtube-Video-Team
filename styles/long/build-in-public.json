@@ -1,0 +1,59 @@
+{
+  "id": "build-in-public",
+  "name": "Build In Public",
+  "format": "long",
+  "version": 1,
+  "description": "Dev log / startup journey — screen recording, commits, metrics, and narration",
+  "best_for": ["dev-logs", "startup", "building", "journey", "transparent"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 6,
+    "model": "waveform",
+    "avg_shot_seconds": 10.0,
+    "first_cut_at": 8.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "commit-pop", "metric-reveal", "slide"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.20,
+    "screen_ui": 0.60,
+    "graphics": 0.15,
+    "broll": 0.05
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "JetBrains Mono",
+    "size": 32,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#E6EDF3",
+    "highlight_color": "#58A6FF",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "commit-hash", "time": "each-commit", "style": "inline-code" },
+    { "slot": "metric-delta", "time": "metrics", "style": "counter" },
+    { "slot": "day-counter", "time": "0-end", "style": "top-right-badge" }
+  ],
+  "palette": {
+    "background": "#0D1117",
+    "surface": "#161B22",
+    "text": "#E6EDF3",
+    "accent": "#58A6FF",
+    "accent2": "#A371F7",
+    "muted": "#8B949E"
+  },
+  "music": { "bpm": 85, "energy": "low", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 6,
+    "mean_brightness": 40,
+    "duration_seconds": 1200,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.20, "screen_ui": 0.60, "graphics": 0.15, "broll": 0.05 }
+  },
+  "source": "designed"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "split-screen",
+  "name": "Split Screen",
+  "format": "short",
+  "version": 1,
+  "description": "Dual-viewport side-by-side or picture-in-picture comparison with synchronized actions",
+  "best_for": ["before-after", "vs-comparison", "reaction", "demos"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 14,
+    "model": "even",
+    "avg_shot_seconds": 4.3,
+    "first_cut_at": 2.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "wipe-vertical", "swap"],
+    "cut_probability": 0.85
+  },
+  "scene_mix": {
+    "talking_head": 0.20,
+    "screen_ui": 0.40,
+    "graphics": 0.40
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Inter Bold",
+    "size": 52,
+    "max_words_on_screen": 5,
+    "uppercase": false,
+    "base_color": "#F6F7F7",
+    "highlight_color": "#FF6B6B",
+    "position": "center-60"
+  },
+  "overlays": [
+    { "slot": "divider", "time": "0-end", "style": "animated-center" },
+    { "slot": "label-left", "time": "each-section", "style": "slide-in-left" },
+    { "slot": "label-right", "time": "each-section", "style": "slide-in-right" }
+  ],
+  "palette": {
+    "background": "#0D0D0D",
+    "surface": "#1A1A1A",
+    "text": "#FFFFFF",
+    "accent": "#FF6B6B",
+    "accent2": "#4ECDC4",
+    "muted": "#888888"
+  },
+  "music": { "bpm": 100, "energy": "medium", "duck_db": -6 },
+  "targets": {
+    "cuts_per_minute": 14,
+    "mean_brightness": 45,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.20, "screen_ui": 0.40, "graphics": 0.40 }
+  },
+  "source": "designed"
+}

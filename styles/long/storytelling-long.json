@@ -1,0 +1,58 @@
+{
+  "id": "storytelling-long",
+  "name": "Storytelling Long",
+  "format": "long",
+  "version": 1,
+  "description": "Narrative series with chapters, character arcs, and emotional pacing — mini-series style",
+  "best_for": ["narrative", "series", "character-driven", "emotional-stories"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 24,
+  "pacing": {
+    "cuts_per_minute": 4,
+    "model": "even",
+    "avg_shot_seconds": 15.0,
+    "first_cut_at": 20.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "match-cut", "l-cut", "time-jump"],
+    "cut_probability": 0.5
+  },
+  "scene_mix": {
+    "talking_head": 0.50,
+    "screen_ui": 0.0,
+    "graphics": 0.15,
+    "broll": 0.35
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 34,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "chapter-title", "time": "each-chapter", "style": "cinematic-title" },
+    { "slot": "time-place", "time": "scene-change", "style": "location-stamp" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#E85D04",
+    "accent2": "#FFD400",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 70, "energy": "low", "duck_db": -15 },
+  "targets": {
+    "cuts_per_minute": 4,
+    "mean_brightness": 40,
+    "duration_seconds": 1800,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.50, "screen_ui": 0.0, "graphics": 0.15, "broll": 0.35 }
+  },
+  "source": "designed"
+}

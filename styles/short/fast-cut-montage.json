@@ -1,0 +1,56 @@
+{
+  "id": "fast-cut-montage",
+  "name": "Fast Cut Montage",
+  "format": "short",
+  "version": 1,
+  "description": "High-energy rapid cuts synced to beat — compilation style with visual rhythm",
+  "best_for": ["compilations", "highlights", "transformations", "energy"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 60,
+  "pacing": {
+    "cuts_per_minute": 40,
+    "model": "beat",
+    "avg_shot_seconds": 1.5,
+    "first_cut_at": 0.3
+  },
+  "transitions": {
+    "list": ["hard-cut", "whip-pan", "match-cut", "speed-ramp"],
+    "cut_probability": 1.0
+  },
+  "scene_mix": {
+    "talking_head": 0.05,
+    "screen_ui": 0.10,
+    "graphics": 0.85
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Bebas Neue",
+    "size": 56,
+    "max_words_on_screen": 3,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FFD400",
+    "position": "center-65"
+  },
+  "overlays": [
+    { "slot": "beat-marker", "time": "each-beat", "style": "flash-ring" }
+  ],
+  "palette": {
+    "background": "#000000",
+    "surface": "#0D0D0D",
+    "text": "#FFFFFF",
+    "accent": "#FFD400",
+    "accent2": "#FF3366",
+    "muted": "#444444"
+  },
+  "music": { "bpm": 145, "energy": "max", "duck_db": -15 },
+  "targets": {
+    "cuts_per_minute": 40,
+    "mean_brightness": 35,
+    "duration_seconds": 30,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.05, "screen_ui": 0.10, "graphics": 0.85 }
+  },
+  "source": "designed"
+}

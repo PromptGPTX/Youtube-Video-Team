@@ -1,0 +1,59 @@
+{
+  "id": "explainer-long",
+  "name": "Explainer Long",
+  "format": "long",
+  "version": 1,
+  "description": "Complex topics with framework diagrams, animated concepts, and structured chapters",
+  "best_for": ["complex-topics", "frameworks", "education", "systems"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 7,
+    "model": "even",
+    "avg_shot_seconds": 8.5,
+    "first_cut_at": 10.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "diagram-build", "arrow-sweep", "fade"],
+    "cut_probability": 0.7
+  },
+  "scene_mix": {
+    "talking_head": 0.25,
+    "screen_ui": 0.20,
+    "graphics": 0.45,
+    "broll": 0.10
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 36,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "framework-diagram", "time": "each-concept", "style": "animated-build" },
+    { "slot": "definition-card", "time": "terms", "style": "pop-in" },
+    { "slot": "summary-box", "time": "chapter-end", "style": "card-stack" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#4ECDC4",
+    "accent2": "#FFD400",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 85, "energy": "medium", "duck_db": -10 },
+  "targets": {
+    "cuts_per_minute": 7,
+    "mean_brightness": 38,
+    "duration_seconds": 1500,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.25, "screen_ui": 0.20, "graphics": 0.45, "broll": 0.10 }
+  },
+  "source": "designed"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "documentary-short",
+  "name": "Documentary Short",
+  "format": "long",
+  "version": 1,
+  "description": "Real stories on-location — cinematic b-roll, interviews, and natural sound",
+  "best_for": ["real-stories", "on-location", "human-interest", "short-docs"],
+  "aspect": "16:9",
+  "resolution": [1920, 1080],
+  "fps": 24,
+  "pacing": {
+    "cuts_per_minute": 5,
+    "model": "even",
+    "avg_shot_seconds": 12.0,
+    "first_cut_at": 10.0
+  },
+  "transitions": {
+    "list": ["hard-cut", "crossfade", "match-cut", "l-cut"],
+    "cut_probability": 0.6
+  },
+  "scene_mix": {
+    "talking_head": 0.40,
+    "screen_ui": 0.0,
+    "graphics": 0.10,
+    "broll": 0.50
+  },
+  "captions": {
+    "mode": "blocks",
+    "font": "Inter Medium",
+    "size": 34,
+    "max_words_on_screen": 14,
+    "uppercase": false,
+    "base_color": "#F0F0F0",
+    "highlight_color": "#FFD400",
+    "position": "bottom-15"
+  },
+  "overlays": [
+    { "slot": "location-card", "time": "new-location", "style": "bottom-fade" },
+    { "slot": "subject-name", "time": "new-speaker", "style": "lower-third" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "text": "#F0F0F0",
+    "accent": "#D4A500",
+    "accent2": "#A0A0A0",
+    "muted": "#777777"
+  },
+  "music": { "bpm": 70, "energy": "low", "duck_db": -15 },
+  "targets": {
+    "cuts_per_minute": 5,
+    "mean_brightness": 42,
+    "duration_seconds": 900,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.40, "screen_ui": 0.0, "graphics": 0.10, "broll": 0.50 }
+  },
+  "source": "designed"
+}

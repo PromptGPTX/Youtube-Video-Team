@@ -1,0 +1,59 @@
+{
+  "id": "dual-perspective",
+  "name": "Dual Perspective",
+  "format": "short",
+  "version": 1,
+  "description": "Two sides of an argument or comparison — split view with synchronized narratives",
+  "best_for": ["debate", "comparison", "pros-cons", "two-sides"],
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "pacing": {
+    "cuts_per_minute": 16,
+    "model": "even",
+    "avg_shot_seconds": 3.75,
+    "first_cut_at": 1.5
+  },
+  "transitions": {
+    "list": ["hard-cut", "split-swap", "merge-split"],
+    "cut_probability": 0.8
+  },
+  "scene_mix": {
+    "talking_head": 0.40,
+    "screen_ui": 0.20,
+    "graphics": 0.40
+  },
+  "captions": {
+    "mode": "karaoke_3",
+    "font": "Montserrat ExtraBold",
+    "size": 52,
+    "max_words_on_screen": 4,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#FF6B00",
+    "position": "center-60"
+  },
+  "overlays": [
+    { "slot": "side-label", "time": "each-side", "style": "top-corner" },
+    { "slot": "vs-divider", "time": "0-end", "style": "animated-center" },
+    { "slot": "winner-badge", "time": "conclusion", "style": "crown-pop" }
+  ],
+  "palette": {
+    "background": "#0A0A0A",
+    "left": "#1A1A2E",
+    "right": "#16213E",
+    "text": "#FFFFFF",
+    "accent": "#E94560",
+    "accent2": "#00D4AA",
+    "muted": "#666666"
+  },
+  "music": { "bpm": 105, "energy": "medium", "duck_db": -8 },
+  "targets": {
+    "cuts_per_minute": 16,
+    "mean_brightness": 32,
+    "duration_seconds": 55,
+    "loudness_lufs": -14,
+    "scene_mix": { "talking_head": 0.40, "screen_ui": 0.20, "graphics": 0.40 }
+  },
+  "source": "designed"
+}
